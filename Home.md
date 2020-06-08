@@ -1,7 +1,11 @@
 ## The fitted mean spectrum
 ![](https://github.com/davis191/J1820_RNAAS/blob/master/img/J1820MeanSpectrum.png) 
 
-This is the mean spectrum of the Type B QPO of MAXI J1820+071. It is fitted with the model: phabs X (gaussian + disk + nthComp + relxillCp), where the fit parameters can be seen below. The reduced chi-squared is 1.716.
+This is the mean spectrum of the Type B QPO of MAXI J1820+071. It is fitted with the model:
+
+               phabs x (gaussian + disk + nthComp + relxillCp)
+
+where the fit parameters can be seen below. The reduced chi-squared is 1.716.
 
 ## The model parameters
 
@@ -36,7 +40,7 @@ This is the mean spectrum of the Type B QPO of MAXI J1820+071. It is fitted with
  | | | | value* denotes that it was frozen|
 
 
-Fitting this mean spectrum was difficult. Any parameters that mean the same thing physically are linked, such as the common parameters between nthComp and [relxillCp](https://arxiv.org/abs/1312.3231) are linked. The reasoning here is that relxillCp is based on nthComp.  The reflection fraction in relxillCp was made negative, which means it functions as only a reflection spectrum, without the intrinsic continuum. That way, the nthComp flux is not double-counted.  The nthComp on which relxill is based assumes a very cold disk, appropriate for AGN. This is not suitable for X-ray binaries, and so the other nthComp component in the model is really fairly different.  
+Fitting this mean spectrum was difficult. Any parameters that mean the same thing physically are linked, such as the common parameters between nthComp and [relxillCp](https://arxiv.org/abs/1312.3231) are linked. The reasoning here is that relxillCp is based on nthComp.  The reflection fraction in relxillCp was made negative, which means it functions as only a reflection spectrum, without the intrinsic continuum. That way, the nthComp flux is not double-counted.  The nthComp on which relxill is based assumes a very cold disk, appropriate for AGN. This is not suitable for X-ray binaries, and so the other nthComp component in the model is really fairly different. The reason relxillCp was added to our relatively simple model was because [talk to Abbie]
 It is quite possible that this source is too bright for NICER (see the residuals at the higher energies) and it is not yet understood how the detector responds to sources like this. Due to this, we are uncertain if the model in completely accurate, but still wished to share what we ran into.
 
 
